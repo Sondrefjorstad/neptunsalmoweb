@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neptun Salmo — Kvalitetssmolt siden 1990</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ══════════ LOADER ══════════ -->
+<div id="loader">
+  <img src="pics/Neptun%20salmo%20logo.png" alt="Neptun Salmo" class="loader-brand">
+  <div id="loader-bar"><div id="loader-fill"></div></div>
+  <span id="loader-pct">0%</span>
+</div>
+
+<!-- ══════════ HEADER ══════════ -->
+<header id="site-header">
+  <a href="#" class="site-logo-wrap">
+    <img src="pics/Neptun%20salmo%20logo.png" alt="Neptun Salmo" class="site-logo">
+  </a>
+  <nav>
+    <a href="#s-om-oss">Om Oss</a>
+    <a href="#s-anlegg">Anlegg</a>
+    <a href="#s-miljo">Miljø</a>
+    <a href="#team-section">Team</a>
+    <a href="#contact-section" class="nav-cta">Kontakt</a>
+  </nav>
+</header>
+
+<!-- ══════════ CANVAS (fixed right 50%) ══════════ -->
+<div id="canvas-wrap">
+  <canvas id="canvas"></canvas>
+</div>
+
+<!-- ══════════ DARK OVERLAY ══════════ -->
+<div id="dark-overlay"></div>
+
+<!-- ══════════ MARQUEE (fixed bottom) ══════════ -->
+<div id="marquee-wrap">
+  <div id="marquee-text">
+    Kvalitetssmolt &nbsp;·&nbsp; Bærekraft &nbsp;·&nbsp; GlobalG.A.P. Sertifisert &nbsp;·&nbsp;
+    Nord-Trøndelag &nbsp;·&nbsp; 5,2 Millioner Smolt &nbsp;·&nbsp; NS9416 Godkjent &nbsp;·&nbsp;
+    DNV GL Revidert &nbsp;·&nbsp; Etablert 1990 &nbsp;·&nbsp;
+    Kvalitetssmolt &nbsp;·&nbsp; Bærekraft &nbsp;·&nbsp; GlobalG.A.P. Sertifisert &nbsp;·&nbsp;
+    Nord-Trøndelag &nbsp;·&nbsp; 5,2 Millioner Smolt &nbsp;·&nbsp; NS9416 Godkjent &nbsp;·&nbsp;
+    DNV GL Revidert &nbsp;·&nbsp; Etablert 1990 &nbsp;·&nbsp;
+  </div>
+</div>
+
+<!-- ══════════ SCROLL CONTAINER ══════════ -->
+<div id="scroll-container">
+
+  <!-- 1 · HERO -->
+  <section class="scroll-section" id="s-hero" data-animation="fade-up">
+    <div class="section-inner">
+      <span class="section-label">Nord-Trøndelag &nbsp;·&nbsp; Namsos</span>
+      <h1 class="hero-heading">
+        <span class="word">Neptun</span>
+        <span class="word">Salmo</span>
+      </h1>
+      <p class="hero-tagline">Produsent av kvalitetssmolt siden 1990.<br>Fra Trøndelagskysten til norske oppdrettsanlegg.</p>
+      <div class="since-wrap">
+        <div class="since-line"></div>
+        <span class="since-text">Etablert 1990</span>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <div class="arrow-bar"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- 2 · OM OSS ·  enter:20  leave:34 -->
+  <section class="scroll-section" id="s-om-oss" data-animation="slide-left">
+    <div class="section-inner">
+      <span class="section-label">001 / Om Oss</span>
+      <h2 class="section-heading">Over 30 år<br>med <em>erfaring</em></h2>
+      <p class="section-body">Neptun Salmo ble etablert i 1990 under navnet Neptun Settefisk. Gründer Per Devik befarte Røykliboten på ski — 30 km fra Namsos — og etablerte der selskapets første settefiskanlegg.</p>
+      <p class="section-note">I 2001 ble Lokkarfisk i Survika på Otterøya overtatt, og produksjonskapasiteten ble doblet. I dag er Neptun Salmo et fremtidsrettet selskap med to moderne anlegg og klare vekstambisjoner.</p>
+    </div>
+  </section>
+
+  <!-- 3 · STATS -->
+  <section class="scroll-section section-stats" id="s-stats" data-animation="stagger-up">
+    <span class="section-label">Nøkkeltall</span>
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-top">
+          <span class="stat-number" data-value="5.2" data-decimals="1">0</span>
+          <span class="stat-suffix">M</span>
+        </div>
+        <span class="stat-label">Smolt produsert per år</span>
+      </div>
+      <div class="stat">
+        <div class="stat-top">
+          <span class="stat-number" data-value="7" data-decimals="0">0</span>
+          <span class="stat-suffix">M</span>
+        </div>
+        <span class="stat-label">Total kapasitet</span>
+      </div>
+      <div class="stat">
+        <div class="stat-top">
+          <span class="stat-number" data-value="35" data-decimals="0">0</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <span class="stat-label">År i bransjen</span>
+      </div>
+      <div class="stat">
+        <div class="stat-top">
+          <span class="stat-number" data-value="17" data-decimals="0">0</span>
+        </div>
+        <span class="stat-label">Engasjerte medarbeidere</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · ANLEGG -->
+  <section class="scroll-section" id="s-anlegg" data-animation="slide-right">
+    <div class="section-inner">
+      <span class="section-label">002 / Anlegg</span>
+      <h2 class="section-heading">To <em>moderne</em><br>anlegg</h2>
+      <p class="section-body">Begge anlegg er godkjent etter NS9416 og revidert av akkreditert tredjepart.</p>
+      <div class="facility">
+        <div class="fac-name">Avd. Røyklibotn</div>
+        <div class="fac-det">Ca. 30 km fra Namsos &nbsp;·&nbsp; 18,7 m³/min</div>
+        <span class="fac-tag">Nytt renseanlegg 2024</span>
+      </div>
+      <div class="facility">
+        <div class="fac-name">Avd. Survik</div>
+        <div class="fac-det">Otterøya &nbsp;·&nbsp; 16 m³/min</div>
+        <span class="fac-tag">Overtatt 2001</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · MILJØ -->
+  <section class="scroll-section" id="s-miljo" data-animation="clip-reveal">
+    <div class="section-inner">
+      <span class="section-label">003 / Miljø & Bærekraft</span>
+      <h2 class="section-heading"><em>Bærekraftig</em><br>produksjon</h2>
+      <p class="section-body">Aktiv miljøansvarlig drift gjennom sertifisering, renseteknologi og kontinuerlig forbedring.</p>
+      <div class="cert-list">
+        <div class="cert-item"><span class="cert-check">✓</span> GlobalG.A.P. — GGN: 4052852050739</div>
+        <div class="cert-item"><span class="cert-check">✓</span> NS9416 godkjent — begge anlegg</div>
+        <div class="cert-item"><span class="cert-check">✓</span> Resipient Klasse 1 — lav påvirkning</div>
+        <div class="cert-item"><span class="cert-check">✓</span> Åpenhetsloven — OECD-standard</div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /scroll-container -->
+
+<!-- ══════════ CTA (full-width) ══════════ -->
+<section id="cta-section">
+  <div class="cta-inner">
+    <div>
+      <span class="fl-label">Ta kontakt</span>
+      <h2 class="fl-heading">La oss snakke<br><em>smolt</em></h2>
+      <p class="cta-body">Har du spørsmål om smoltproduksjon, leveranse eller samarbeid? Vi er klare.</p>
+    </div>
+    <a href="mailto:post@neptunsalmo.no" class="cta-button">post@neptunsalmo.no</a>
+  </div>
+</section>
+
+<!-- ══════════ TEAM (full-width, below scroll) ══════════ -->
+<section id="team-section">
+  <div class="team-header">
+    <span class="fl-label">Vårt team</span>
+    <h2 class="fl-heading">Menneskene bak<br><em>Neptun Salmo</em></h2>
+  </div>
+  <div class="team-grid">
+    <div class="t-card">
+      <div class="t-img-wrap">
+        <img src="pics/team/anders%20bj%C3%B8rkli.avif" alt="Anders Bjørkli" loading="lazy">
+      </div>
+      <div class="t-info">
+        <div class="t-name">Anders Bjørkli</div>
+        <div class="t-role">Daglig leder</div>
+      </div>
+    </div>
+    <div class="t-card">
+      <div class="t-img-wrap">
+        <img src="pics/team/svein%20egil%20ristad.avif" alt="Svein Egil Ristad" loading="lazy">
+      </div>
+      <div class="t-info">
+        <div class="t-name">Svein Egil Ristad</div>
+        <div class="t-role">Økonomisjef</div>
+      </div>
+    </div>
+    <div class="t-card">
+      <div class="t-img-wrap">
+        <img src="pics/team/anne%20helen%20devik.avif" alt="Anne Helen Devik" loading="lazy">
+      </div>
+      <div class="t-info">
+        <div class="t-name">Anne Helen Devik</div>
+        <div class="t-role">Kvalitetsleder</div>
+      </div>
+    </div>
+    <div class="t-card">
+      <div class="t-img-wrap">
+        <img src="pics/team/peter%20anderson.avif" alt="Peter Anderson" loading="lazy">
+      </div>
+      <div class="t-info">
+        <div class="t-name">Peter Anderson</div>
+        <div class="t-role">Driftsleder · Røyklibotn</div>
+      </div>
+    </div>
+    <div class="t-card">
+      <div class="t-img-wrap">
+        <img src="pics/team/agnar%20jakobsen.avif" alt="Agnar Jakobsen" loading="lazy">
+      </div>
+      <div class="t-info">
+        <div class="t-name">Agnar Jakobsen</div>
+        <div class="t-role">Driftsleder · Survik</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONTACT (full-width) ══════════ -->
+<section id="contact-section">
+  <div class="contact-bg">
+    <img src="pics/bakgrunnsbile.jpg" alt="">
+  </div>
+  <div class="contact-inner">
+    <div class="contact-left">
+      <span class="fl-label">Kontakt oss</span>
+      <h2 class="fl-heading">Namsos,<br><em>Nord-Trøndelag</em></h2>
+      <p class="contact-text">Selskapet holder til i hjertet av Trøndelag, med anlegg langs kysten og i naturskjønne omgivelser.</p>
+    </div>
+    <div class="contact-right">
+      <div class="ci">
+        <span class="ci-label">E-post</span>
+        <a href="mailto:post@neptunsalmo.no" class="ci-val">post@neptunsalmo.no</a>
+      </div>
+      <div class="ci">
+        <span class="ci-label">Hovedkontor</span>
+        <span class="ci-val">Namdalshagen, Namsos</span>
+        <span class="ci-sub">Nord-Trøndelag</span>
+      </div>
+      <div class="ci">
+        <span class="ci-label">Avd. Røyklibotn</span>
+        <span class="ci-val">Ca. 30 km fra Namsos</span>
+      </div>
+      <div class="ci">
+        <span class="ci-label">Avd. Survik</span>
+        <span class="ci-val">Survika, Otterøya</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <img src="pics/Neptun%20salmo%20logo.png" alt="Neptun Salmo" class="ft-logo">
+  <span class="ft-tag">Produsent av kvalitetssmolt siden 1990</span>
+  <span class="ft-copy">© 2025 Neptun Salmo AS</span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
